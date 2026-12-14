@@ -31,4 +31,9 @@ User-agent: CCBot
 Allow: /
 
 # No training licence beyond what the AGPL already allows: read, quote, link.
+# Was Maschinen mit dem Inhalt tun duerfen: lesen und zitieren ja, zum Training
+# verwenden nein. Das ist eine Praeferenz, keine Lizenz; die AGPL bleibt die
+# Lizenz.
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+
 Sitemap: https://sebastianhochreiter.github.io/sitemap.xml
